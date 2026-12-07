@@ -208,3 +208,16 @@ Tests: 81 passed, 1 skipped; demo rehearse offline PASS.
 - Role B task exports from CVAT: normalize/check from sanitized Before ZIPs completed with 0 issues / 0 checker flags.
 - Final Role B c2 Before package (2026-12-07): refreshed from CVAT; ZIPs contain annotations only with owner username/email metadata removed. Normalize: 480 states, 0 events, 200 landmarks, 4 faces, 0 issues; checker: 0 flags. SHA-256 is recorded in the external handoff manifest. Status: READY_FOR_GROUP_REVIEW; no gold was supplied, so accuracy was not assessed.
 - Git security: current tracked tree has no nonempty CVAT token/password assignment. One historical CVAT password remains in Git history and must be revoked/rotated; history was not rewritten.
+
+
+## Role B correction handoff (2026-12-07, Windows / Python 3.11.9)
+
+| Check | Result |
+|---|---|
+| `python -m dms_lab preflight --cvat off` | PASS: 24 checks, 0 FAIL, 0 WARN (run with the repository virtual environment). |
+| `python -m pytest -q` | Initial default-encoding run: 83 passed, 1 skipped, 1 failed because Windows cp1252 could not decode UTF-8 HTML in `test_report_html_escapes`. |
+| `python -X utf8 -m pytest -q` | PASS: 84 passed, 1 skipped. |
+| `python -m dms_lab demo rehearse --mode offline` | PASS; fixture only, not a live CVAT round-trip. |
+| After export / normalize / check | PASS: normalized 480 states, 0 events, 4 faces, 200 landmarks, 0 normalization issues; checker 0 flags. |
+| Before/After comparison | PASS: only 25 gaze values changed (frames 55?79); all 200 landmarks match official Before; no other state fields changed. |
+
