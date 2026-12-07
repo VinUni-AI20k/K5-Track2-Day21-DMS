@@ -1,0 +1,19 @@
+layers:
+- name: A_state_frames
+  sample_n: 0
+  confirmed_errors: 0
+- name: A_landmark_points
+  sample_n: 0
+  confirmed_errors: 0
+- name: B_events
+  sample_n: 0
+  confirmed_errors: 0
+permission_ok: true
+reference_ok: false
+guideline_ok: true
+coverage_ok: false
+review_complete: false
+notes:
+- Confirmed error rates not yet evaluated.
+- C1 replica reviewed by Bach.
+- Adjudication pending approval.

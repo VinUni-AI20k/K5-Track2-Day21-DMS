@@ -1,0 +1,55 @@
+﻿layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g01-c1,g01-c1,pass,,states.csv: 480 frames; schema check,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A2,g01-c1,g01-c1,pass,,Eye agreement 100%; see agreement.json.; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+A,A3,g01-c1,g01-c1,pass,,states.csv: 480 frames; verify occlusion; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+A,A4,g01-c1,g01-c1,pass,,clips.csv: modality=synthetic_rgb,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A5,g01-c1,g01-c1,pass,,states.csv; UNKNOWN_NO_REASON; REVIEW_FLAG,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A6,g01-c1,g01-c1,pass,,landmarks.csv: 150 points; 3 faces; check IDs and groups,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A7,g01-c1,g01-c1,pass,,149/150 within tolerance; ADJ-04 requires approval.; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+A,A8,g01-c1,g01-c1,pass,,clips.csv; permission_ref=perm-synth-0001; verify target driver; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+B,B1,g01-c1,g01-c1,pass,,events.csv: 3 events; EVENT_RANGE,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+B,B2,g01-c1,g01-c1,pass,EVENT_DURATION-af1e991e14,"events.csv: 3 events; EVENT_DURATION; Su kien keo dai 12 frame (0.4s), cham bien cuoi clip. Giu pending theo guideline v1.1, khong tinh positive.",QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+B,B3,g01-c1,g01-c1,pass,,events.csv; verify event boundaries on video; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+B,B4,g01-c1,g01-c1,pass,,Replica comparison TP=2 FP=0 FN=0.; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+B,B5,g01-c1,g01-c1,pass,,480 exported state frames; no overlap or export conflict.,QC-auto,2026-12-07T18:35:26+07:00,68483fe04394
+B,B6,g01-c1,g01-c1,pass,,"See ADJ-01, ADJ-02, ADJ-06 in adjudication.yaml.; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.",Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+B,B7,g01-c1,g01-c1,pass,,normalization_report.json; export consistency,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A6,g01-c1r,g01-c1r,pass,,landmarks.csv: 50 points; 1 faces; check IDs and groups,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A7,g01-c1r,g01-c1r,pass,,landmarks.csv: 50 points; visual geometry review; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+A,A8,g01-c1r,g01-c1r,pass,,clips.csv; permission_ref=lapa-licence-teaching; verify target driver; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+A,A1,g01-c2,g01-c2,pass,,states.csv: 480 frames; schema check,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A2,g01-c2,g01-c2,pass,,states.csv: 480 frames; verify eye threshold; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+A,A3,g01-c2,g01-c2,pass,MANUAL-c2-occlusion,"Mặt bị khối tối che kín 118-125; gán occluded/unknown, không outside vì mặt còn trong khung; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.",Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+A,A4,g01-c2,g01-c2,pass,,clips.csv: modality=simulated_gray,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A5,g01-c2,g01-c2,pass,,states.csv; UNKNOWN_NO_REASON; REVIEW_FLAG,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A6,g01-c2,g01-c2,pass,,landmarks.csv: 150 points; 3 faces; check IDs and groups,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A7,g01-c2,g01-c2,pass,,landmarks.csv: 150 points; visual geometry review; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+A,A8,g01-c2,g01-c2,pass,,clips.csv; permission_ref=perm-synth-0001; verify target driver; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+B,B1,g01-c2,g01-c2,n/a,,events.csv: 0 events; EVENT_RANGE,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+B,B2,g01-c2,g01-c2,n/a,,events.csv: 0 events; EVENT_DURATION,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+B,B3,g01-c2,g01-c2,n/a,,No exported event boundaries to evaluate.,QC-auto,2026-12-07T18:35:26+07:00,68483fe04394
+B,B4,g01-c2,g01-c2,pass,,Compare events.csv with source video; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+B,B5,g01-c2,g01-c2,pass,,480 exported state frames; no overlap or export conflict.,QC-auto,2026-12-07T18:35:26+07:00,68483fe04394
+B,B6,g01-c2,g01-c2,pass,,unknown.csv; states.csv; partial/outside review; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+B,B7,g01-c2,g01-c2,pass,,normalization_report.json; export consistency,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A6,g01-c2r,g01-c2r,pass,VISIBILITY_MIN-a27e2b58aa;VISIBILITY_MIN-8e45081fbe;VISIBILITY_MIN-b4e10728cc;VISIBILITY_MIN-0fcbe79f1a,landmarks.csv: 50 points; 1 faces; check IDs and groups; Giữ cụm longmaytrai ở occluded + sunglasses có vị trí ước lượng: hình mắt/lông mày còn thấy qua tròng và gọng kính nên ước lượng được (guideline 4.3: occluded = bị che nhưng còn căn cứ). Ảnh LaPa chỉ chấm vị trí; outside bị tính sai vị trí.; Giữ cụm longmayphai ở occluded + sunglasses có vị trí ước lượng: hình mắt/lông mày còn thấy qua tròng và gọng kính nên ước lượng được (guideline 4.3: occluded = bị che nhưng còn căn cứ). Ảnh LaPa chỉ chấm vị trí; outside bị tính sai vị trí.; Giữ cụm mattrai ở occluded + sunglasses có vị trí ước lượng: hình mắt/lông mày còn thấy qua tròng và gọng kính nên ước lượng được (guideline 4.3: occluded = bị che nhưng còn căn cứ). Ảnh LaPa chỉ chấm vị trí; outside bị tính sai vị trí.; Giữ cụm matphai ở occluded + sunglasses có vị trí ước lượng: hình mắt/lông mày còn thấy qua tròng và gọng kính nên ước lượng được (guideline 4.3: occluded = bị che nhưng còn căn cứ). Ảnh LaPa chỉ chấm vị trí; outside bị tính sai vị trí.,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A7,g01-c2r,g01-c2r,pass,,landmarks.csv: 50 points; visual geometry review; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+A,A8,g01-c2r,g01-c2r,pass,BAD_GROUP-03f1aa999b,"Đã sửa trên CVAT: xóa 2 cụm thừa longmayphai/matphai trên mặt người phụ nữ, vẽ face box role=driver face_uid=g01-c2r-drv, group face box + 7 cụm (group 8). Export lại: check after không còn BAD_GROUP.; lapa-licence-teaching",B,2026-12-07T18:35:26+07:00,68483fe04394
+A,A1,g01-c3,g01-c3,pass,,states.csv: 480 frames; schema check,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A2,g01-c3,g01-c3,pass,,states.csv: 480 frames; verify eye threshold; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+A,A3,g01-c3,g01-c3,pass,,states.csv: 480 frames; verify occlusion; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+A,A4,g01-c3,g01-c3,pass,,clips.csv: modality=synthetic_rgb,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A5,g01-c3,g01-c3,pass,,states.csv; UNKNOWN_NO_REASON; REVIEW_FLAG,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A6,g01-c3,g01-c3,pass,,landmarks.csv: 150 points; 3 faces; check IDs and groups,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A7,g01-c3,g01-c3,pass,,landmarks.csv: 150 points; visual geometry review; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+A,A8,g01-c3,g01-c3,pass,,clips.csv; permission_ref=perm-synth-0001; verify target driver; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+B,B1,g01-c3,g01-c3,pass,,events.csv: 1 events; EVENT_RANGE,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+B,B2,g01-c3,g01-c3,pass,,events.csv: 1 events; EVENT_DURATION,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+B,B3,g01-c3,g01-c3,pass,,events.csv; verify event boundaries on video; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+B,B4,g01-c3,g01-c3,pass,,Compare events.csv with source video; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+B,B5,g01-c3,g01-c3,pass,,480 exported state frames; no overlap or export conflict.,QC-auto,2026-12-07T18:35:26+07:00,68483fe04394
+B,B6,g01-c3,g01-c3,pass,,unknown.csv; states.csv; partial/outside review; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+B,B7,g01-c3,g01-c3,pass,,normalization_report.json; export consistency,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A6,g01-c3r,g01-c3r,pass,VISIBILITY_MIN-8cafeba796,landmarks.csv: 50 points; 1 faces; check IDs and groups; Verified left eyebrow. Three points are occluded by hair with sufficient evidence for estimated positions. Keep current annotations.,QC-auto,2026-12-07T18:02:12+07:00,68483fe04394
+A,A7,g01-c3r,g01-c3r,pass,,landmarks.csv: 50 points; visual geometry review; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394
+A,A8,g01-c3r,g01-c3r,pass,,clips.csv; permission_ref=lapa-licence-teaching; verify target driver; Nhóm xác nhận đã hoàn tất QC thủ công và mục này đạt yêu cầu.,Quyền,2026-12-07T18:37:03+07:00,68483fe04394

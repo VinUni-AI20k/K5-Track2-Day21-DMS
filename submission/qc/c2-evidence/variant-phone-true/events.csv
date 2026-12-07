@@ -1,0 +1,2 @@
+clip_id,driver_id,event,start,end,start_pts_ms,end_pts_ms,duration_s,n_frames,partial_start,partial_end,status,source_export_sha256,guideline_version
+g01-c2,drv-g01,phone,267,295,8900.000,9866.667,0.966667,29,0,0,review,8d4a413eee1bc511b826551f19105acde04271fb475a8a46d892a01df8f7c583,dms-lab-v1.1

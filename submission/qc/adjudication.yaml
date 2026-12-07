@@ -1,0 +1,92 @@
+guideline_version: dms-lab-v1.1
+clip_id: g01-c1
+method: C1 Replica Agreement
+primary_annotator: Quyền
+replica_reviewer: Bách
+adjudicators:
+- Quyền
+- Bách
+status: approved
+decisions:
+- id: ADJ-01
+  field:
+  - gaze
+  - phone_event
+  ranges:
+  - - 18
+    - 33
+  - - 193
+    - 195
+  - - 278
+    - 293
+  - - 468
+    - 479
+  affected_frames: 47
+  proposed:
+  - unknown
+  - unknown
+  reason: Hai mắt nhắm, không đủ căn cứ xác định hướng nhìn.
+  decision: keep_reference
+- id: ADJ-02
+  field:
+  - gaze
+  - phone_event
+  ranges:
+  - - 140
+    - 147
+  affected_frames: 8
+  proposed:
+  - road
+  - 'false'
+  reason: Kiểm tra hướng nhìn của mắt còn mở.
+  decision: keep_reference
+- id: ADJ-03
+  field: mouth
+  frames:
+  - 78
+  - 86
+  - 94
+  - 102
+  proposed: talk
+  reason: Xét ngữ cảnh chuyển động miệng khi nói.
+  decision: keep_reference
+- id: ADJ-04
+  field: landmark
+  frame: 143
+  point_id: 22
+  skeleton: matphai
+  reference:
+  - 344.4
+  - 240.67
+  replica:
+  - 337.0
+  - 239.0
+  distance_px: 7.586
+  proposed:
+  - 337.0
+  - 239.0
+  reason: Kiểm tra vị trí khóe trong mắt.
+  decision: keep_reference
+- id: ADJ-05
+  field: landmark
+  frame: 24
+  point_id: 49
+  decision: within_tolerance
+  delta_x: 4.0
+  delta_y: 3.11
+  reason: Cả hai trục nằm trong dung sai 5 px.
+- id: ADJ-06
+  rule_id: EVENT_DURATION
+  field: eyes_closed
+  frames:
+  - 468
+  - 479
+  decision: accepted_pending
+  reason: 12 frame, chạm biên cuối clip.
+provenance:
+  replica_origin: AI-assisted, human-reviewed
+  independent_human_replica: false
+  adjudicated_gold_available: true
+  reference_scope: C1 team-approved
+final_decision: keep_after_reference
+approval_basis: Theo xác nhận của Quyền.
