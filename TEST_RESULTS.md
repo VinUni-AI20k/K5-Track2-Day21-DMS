@@ -111,7 +111,7 @@ hands-on UI work moved to student exploration E1–E7 (`STUDENT_LAB.md` §5.1).
 
 | Check | Result |
 |---|---|
-| R05 sign-off | instructor checked task 72 at `corrected`; recorded in private `reference/review.yaml` (state_reference: approved) |
+| R05 sign-off | instructor checked the corrected task; recorded in private `reference/review.yaml` (state_reference: approved) |
 | Bug found by running the class commands on the private root | `export`/`normalize` used the student `data/manifests` (FileNotFoundError). Fixed in `load_config`: a config inside a `DEMO_ROOT` defaults `paths.manifests`/`paths.prepared` to that root; test added |
 | Class command sequence (`demo/REAL_CLASS_SCRIPT.md` §2) on live CVAT | before 2 flags (EVENT_DURATION 216–240, EVENT_STATE_CONFLICT 241–275), after 0; compare 2 → 0, Rework (batch) → Release |
 | `scripts/ui_smoke_qc01.py --root` / `scripts/ui_show_check.py --root` | PASS / PASS (re-run after `demo prepare`) |
@@ -150,7 +150,7 @@ CVAT job per clip (`assignment.landmark_job_size`). The overlap replica covers c
 | Coach: hard-case coverage, same seed | 6/6 groups OK |
 | Coach: hidden tests | 20 passed |
 | Coach: grader on simulated submissions (g01) | good 96/96 auto, sloppy 57.93/96 |
-| Coach: `provision --groups g01` dry-run | 6 tasks; landmark task 12 images, `-r2` 4 images |
+| Coach: `provision --groups g01` dry-run | 6 tasks; landmark task with 12 images, `-r2` 4 images |
 
 Time estimates in `STUDENT_LAB.md` §3 are estimates, not measured on students.
 
@@ -196,3 +196,28 @@ review_log statuses, one root cause → several flags, link caveat) and ends wit
 at in CVAT, usual fix) for the rules present. Every rule in `RULES` has help text (unit test). Rendered from
 `demo rehearse --mode offline` and checked in headless Chrome; samples in `examples/demo_offline/report_*.html`.
 Tests: 81 passed, 1 skipped; demo rehearse offline PASS.
+
+
+## Role B local execution record (2026-12-07)
+
+- `.venv` dependency install/check: PASS; `defusedxml` available.
+- `python -m dms_lab preflight --config config/lab.yaml --cvat on`: 29 checks, 0 FAIL, 1 WARN (CVAT 2.74.1 vs tested 2.75).
+- `python -X utf8 -m pytest -q`: 84 passed, 1 skipped. A first run without UTF-8 mode had 1 environment-specific failure because Windows cp1252 could not decode UTF-8 HTML in `test_report_html_escapes`; no source/test changes were made.
+- `python -m dms_lab demo rehearse --mode offline`: PASS; offline fixture only, not a live round-trip.
+- No live demo rehearsal was run; authorization was scoped to the assigned CVAT tasks.
+- Role B task exports from CVAT: normalize/check from sanitized Before ZIPs completed with 0 issues / 0 checker flags.
+- Final Role B c2 Before package (2026-12-07): refreshed from CVAT; ZIPs contain annotations only with owner username/email metadata removed. Normalize: 480 states, 0 events, 200 landmarks, 4 faces, 0 issues; checker: 0 flags. SHA-256 is recorded in the external handoff manifest. Status: READY_FOR_GROUP_REVIEW; no gold was supplied, so accuracy was not assessed.
+- Git security: current tracked tree has no nonempty CVAT token/password assignment. One historical CVAT password remains in Git history and must be revoked/rotated; history was not rewritten.
+
+
+## Role B correction handoff (2026-12-07, Windows / Python 3.11.9)
+
+| Check | Result |
+|---|---|
+| `python -m dms_lab preflight --cvat off` | PASS: 24 checks, 0 FAIL, 0 WARN (run with the repository virtual environment). |
+| `python -m pytest -q` | Initial default-encoding run: 83 passed, 1 skipped, 1 failed because Windows cp1252 could not decode UTF-8 HTML in `test_report_html_escapes`. |
+| `python -X utf8 -m pytest -q` | PASS: 84 passed, 1 skipped. |
+| `python -m dms_lab demo rehearse --mode offline` | PASS; fixture only, not a live CVAT round-trip. |
+| After export / normalize / check | PASS: normalized 480 states, 0 events, 4 faces, 200 landmarks, 0 normalization issues; checker 0 flags. |
+| Before/After comparison | PASS: only 25 gaze values changed (frames 55?79); all 200 landmarks match official Before; no other state fields changed. |
+
