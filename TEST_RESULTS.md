@@ -204,5 +204,5 @@ Tests: 81 passed, 1 skipped; demo rehearse offline PASS.
 - `python -m dms_lab preflight --config config/lab.yaml --cvat on`: 29 checks, 0 FAIL, 1 WARN (CVAT 2.74.1 vs tested 2.75).
 - `python -X utf8 -m pytest -q`: 84 passed, 1 skipped. A first run without UTF-8 mode had 1 environment-specific failure because Windows cp1252 could not decode UTF-8 HTML in `test_report_html_escapes`; no source/test changes were made.
 - `python -m dms_lab demo rehearse --mode offline`: PASS; offline fixture only, not a live round-trip.
-- No live demo rehearsal was run; authorization was scoped to CVAT tasks 34 and 35.
+- No live demo rehearsal was run; authorization was scoped to the assigned CVAT tasks.
 - Role B task exports from CVAT: normalize/check from sanitized Before ZIPs completed with 0 issues / 0 checker flags.
