@@ -206,3 +206,5 @@ Tests: 81 passed, 1 skipped; demo rehearse offline PASS.
 - `python -m dms_lab demo rehearse --mode offline`: PASS; offline fixture only, not a live round-trip.
 - No live demo rehearsal was run; authorization was scoped to the assigned CVAT tasks.
 - Role B task exports from CVAT: normalize/check from sanitized Before ZIPs completed with 0 issues / 0 checker flags.
+- Final Role B c2 Before package (2026-12-07): refreshed from CVAT; ZIPs contain annotations only with owner username/email metadata removed. Normalize: 480 states, 0 events, 200 landmarks, 4 faces, 0 issues; checker: 0 flags. SHA-256 is recorded in the external handoff manifest. Status: READY_FOR_GROUP_REVIEW; no gold was supplied, so accuracy was not assessed.
+- Git security: current tracked tree has no nonempty CVAT token/password assignment. One historical CVAT password remains in Git history and must be revoked/rotated; history was not rewritten.
