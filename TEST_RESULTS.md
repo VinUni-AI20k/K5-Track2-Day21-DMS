@@ -111,7 +111,7 @@ hands-on UI work moved to student exploration E1–E7 (`STUDENT_LAB.md` §5.1).
 
 | Check | Result |
 |---|---|
-| R05 sign-off | instructor checked task 72 at `corrected`; recorded in private `reference/review.yaml` (state_reference: approved) |
+| R05 sign-off | instructor checked the corrected task; recorded in private `reference/review.yaml` (state_reference: approved) |
 | Bug found by running the class commands on the private root | `export`/`normalize` used the student `data/manifests` (FileNotFoundError). Fixed in `load_config`: a config inside a `DEMO_ROOT` defaults `paths.manifests`/`paths.prepared` to that root; test added |
 | Class command sequence (`demo/REAL_CLASS_SCRIPT.md` §2) on live CVAT | before 2 flags (EVENT_DURATION 216–240, EVENT_STATE_CONFLICT 241–275), after 0; compare 2 → 0, Rework (batch) → Release |
 | `scripts/ui_smoke_qc01.py --root` / `scripts/ui_show_check.py --root` | PASS / PASS (re-run after `demo prepare`) |
@@ -150,7 +150,7 @@ CVAT job per clip (`assignment.landmark_job_size`). The overlap replica covers c
 | Coach: hard-case coverage, same seed | 6/6 groups OK |
 | Coach: hidden tests | 20 passed |
 | Coach: grader on simulated submissions (g01) | good 96/96 auto, sloppy 57.93/96 |
-| Coach: `provision --groups g01` dry-run | 6 tasks; landmark task 12 images, `-r2` 4 images |
+| Coach: `provision --groups g01` dry-run | 6 tasks; landmark task with 12 images, `-r2` 4 images |
 
 Time estimates in `STUDENT_LAB.md` §3 are estimates, not measured on students.
 
